@@ -1,0 +1,1793 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=618000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>7e729f4947ba22108a4393c4116d4320</copied_from>
+        <copied_from_name>Inquiry Task</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>copy_of_inquiry_task</internal_name>
+        <label_cache>[{"name":"4171afd8-5dff-4497-942f-c0f57d917664.Record.sys_id","label":"1 - Look Up Record➛Demo Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_thl_app_0006_demo_request","column_name":"sys_id","usedInstances":{"d85c87a9-9838-4369-940e-23c0e8e19551":["conditions"]}},{"name":"flow_variable.task_create","label":"Flow Variables➛task_create","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","usedInstances":{"b20232a2-ea29-46bc-973b-3fe16ca4c0ad":["condition"]},"attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"cc009ee1-fb9c-43df-aa67-e17a295e5cbc"}},{"name":"subflow.trigger_sysid","label":"Input➛Trigger Sysid","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"4171afd8-5dff-4497-942f-c0f57d917664":["conditions"],"63fbc958-e81f-4d76-a119-1eba53117aec":["conditions"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d6316453-3b2f-44d3-8743-b07327b9e630","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"4171afd8-5dff-4497-942f-c0f57d917664.Record","label":"1 - Look Up Record➛Demo Request Record","reference":"x_thl_app_0006_demo_request","reference_display":"Demo Request","type":"reference","base_type":"reference","usedInstances":{"18a87d1d-5a26-49f5-91c0-260b7911c06b":["conditions"],"659a9656-ab34-4ed8-b8c7-10ae4f4e5a4f":["record"],"a396b086-2039-4ae6-a4fd-e59c3fa80758":["record"],"2ea74923-f81e-4430-92dd-936ea4d7089b":["record"],"e2286518-b739-4e24-b22d-782c3762d8c9":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d85c87a9-9838-4369-940e-23c0e8e19551.Count","label":"6 - Look Up Records➛カウント","reference_display":"カウント","type":"integer","base_type":"integer","usedInstances":{"dd2ce80b-63ca-40fc-b4d0-c4e671b481cf":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"flow_variable.task_complete","label":"Flow Variables➛task_complete","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","usedInstances":{"92a78205-428b-42d8-8966-66dfb83353be":["condition"]},"attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"7d9e58bf-8dd0-412b-9354-7acd2e0edd48"}},{"name":"18a87d1d-5a26-49f5-91c0-260b7911c06b.Count","label":"13 - Look Up Records➛カウント","reference_display":"カウント","type":"integer","base_type":"integer","usedInstances":{"c7519caf-6def-4e7b-82e1-e098176b28e9":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4171afd8-5dff-4497-942f-c0f57d917664.Record.approval","label":"1 - Look Up Record➛Demo Request Record➛Approval","reference":"","reference_display":"Approval","type":"choice","base_type":"choice","parent_table_name":"x_thl_app_0006_demo_request","column_name":"approval","choices":[{"used":false,"label":"Not Yet Requested","reference":false,"image":"","rawLabel":"Not Yet Requested","selected":false,"missing":false,"value":"not requested","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Requested","reference":false,"image":"","rawLabel":"Requested","selected":false,"missing":false,"value":"requested","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Approved","reference":false,"image":"","rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"task","dependent_values":[""]}}],"usedInstances":{"36d6db6e-a58a-43e1-8a09-bc15d7c8c8f5":["condition"]}},{"name":"subflow.manager_userid","label":"Input➛Manager Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","column_name":"","usedInstances":{"63fbc958-e81f-4d76-a119-1eba53117aec":["conditions"],"2ea74923-f81e-4430-92dd-936ea4d7089b":["assigned_to"]},"attributes":{"uiType":"string","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"a6da0e12-774b-400f-8bdf-3b772679db49","sourceUiUniqueId":"","sourceType":"","sourceId":""}}]</label_cache>
+        <master_snapshot>dafae4ed47ba62108a4393c4116d432b</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Inquiry Task</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:30:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>db98ec2d47ba62108a4393c4116d4361</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Inquiry Task</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="app 0008" source="x_thl_app_0008">137fe56f47e662508a4393c4116d4336</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name>sys_hub_flow_db98ec2d47ba62108a4393c4116d4361</sys_update_name>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:19</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_variable_value action="delete_multiple" query="document_key=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=db98ec2d47ba62108a4393c4116d4361^sys_idNOT IN1798ec2d47ba62108a4393c4116d4362"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>db98ec2d47ba62108a4393c4116d4361</id>
+        <name>Copy of Inquiry Task</name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:30:59</sys_created_on>
+        <sys_id>1798ec2d47ba62108a4393c4116d4362</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:30:59</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=1798ec2d47ba62108a4393c4116d4362"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=db98ec2d47ba62108a4393c4116d4361^sys_idNOT IN5398606d47ba62108a4393c4116d4345,5f98606d47ba62108a4393c4116d4341"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d6316453-3b2f-44d3-8743-b07327b9e630</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>trigger_sysid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Trigger Sysid</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</model>
+        <model_id>db98ec2d47ba62108a4393c4116d4361</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_db98ec2d47ba62108a4393c4116d4361</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>5398606d47ba62108a4393c4116d4345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:00</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5398606d47ba62108a4393c4116d4345"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=a6da0e12-774b-400f-8bdf-3b772679db49</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>manager_userid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Manager Record</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</model>
+        <model_id>db98ec2d47ba62108a4393c4116d4361</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_db98ec2d47ba62108a4393c4116d4361</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_user">sys_user</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>5f98606d47ba62108a4393c4116d4341</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:00</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5f98606d47ba62108a4393c4116d4341"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=db98ec2d47ba62108a4393c4116d4361^sys_idNOT INef98606d47ba62108a4393c4116d434f,2798606d47ba62108a4393c4116d4350,6b98606d47ba62108a4393c4116d4350,2f98606d47ba62108a4393c4116d4350,6398606d47ba62108a4393c4116d4351,2798606d47ba62108a4393c4116d4351,e798606d47ba62108a4393c4116d4351"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment>トリガーの検索</comment>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>ef98606d47ba62108a4393c4116d434f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:45</sys_updated_on>
+        <ui_id>4171afd8-5dff-4497-942f-c0f57d917664</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VYW2/iOhD+K1GeKSchQKBvq62QVjpnK3W7+9KtLCd2wDrGTm2nLUX89x3HSaDcS1lt99HjuXwz883gcDf3GfEvfTIMhtlw2BvEQRBFQdDvRykOkyTqp0mQ4K7f8gWeUtA0OOEUjo+YF/b8jMyEI5znKAAzROhUIkUfCqoNaBGmc45nPyrlK7j1bprbdMI4UVT4l3f3LT/HCkIYqvzL+dqVmeUUcZxQDk5uLQLvq4XTOhr9K+PNbGyA+oiEcy0VsViClk+fDRWEQqgMc01b/hQLgo1Us0aiKCbXgi8FEyYMePSt8rNmL+B+EFi9jEJaKXV3zRFVlXLidCJZSq9zw6RwEgfUXUpeTMVXl4CtMc1wwU1dY5AUGvzR3GK2ICpE2beJfLqpA46YKNOrLrlMMW9O2BjFksJQbXtBOZ2CIzSFLjMxRrmSj6w0BizT9pjDoZ1x+QRBNRuLNk4t8DaUCLdHIL8qxT+wYjaL/8ANGAMgxqHbyBVdy0KVVXlEKS90eaGw0M6XvyhrhR4Ki9JlXeWHXIlAQaeK5eYTGDzSKpVFqyZ4by9FhktKpFIQZmPqFZbrmUaM/CzAmMznukhsum0o0ngMQOGWkcVik+/Hmp02CJ9XkR6b5VbjbalXI/FKVo1EeLaR6MLS+DNDYVTx8WbiEMtdwgeoHpK9JCDLfmupDHKVW+H6Jo1PZuiIUU5ereojwNXG15ZsXjLbhbciaGZjrO3szl+/sz8kPQEQQa7eTHAmyp9MAHoe3vb2UiMJ13hQtn9lQ1sZ1ukme7FnpPdy+pYt+1rz9wiQteE3QOTdOpRbgNf7tXZfUTc6G3WjztuoC8S5mzfom6ptKXD9MrKtq/VfrD5e1wd2rRiEi/uG+p9Pixm+NWbHxlybzehNw7nKLHdztYNgZ3537Ri21u+c7gmYVvGQG1b0xMiYmmX0WotI84T5/9vuK3Y1M1Sm9+43XLj3mZ+svOFYhqbQJ5bDw1LRFKigEVYUZbIQBFVPyiVtbN8yprSplDd3yA01hRKehJHzzIR6pbbXaJ9jsxyRXW34JfPq9CoM2oP0vDI9r0nvbcXYsY+6Z3zrvWcfjTDjZenh0yBf6R1VSqodO+lA1/a0/8iFdSSo8Kyg3r/RtvF962Y7gPWv+M5879ZJKU66HdyPozAMgjAgcTCI43DQT7I+jrvZctAQ0iKFtQieMyAGuEc1EequBpurxe3Gk/8MgZ37z6hycSze2vhKCvtt2omNZwFDn70a8OGUqn2RSMkpFkt69v7Ywvgo/5cU7Ha9Nk7077am/a4f84J9F+yhoF8sKQY06AxCkl4M4jC+6GakfzEkuHeBh0kvjghNu9npv8/3vwAsd2iSRhQAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>requestの初期化</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>2798606d47ba62108a4393c4116d4350</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:45</sys_updated_on>
+        <ui_id>659a9656-ab34-4ed8-b8c7-10ae4f4e5a4f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U32/aMBD+V1CeATkkQOGtEkLaw1qJTX3pOsuJL2DJsYPjUBjif985cShttw4hpGnS8nZn3/fj/CmP+0DwYBrEwEk4CUdpFEbRgJDBTRwmoygJBzxiAGHQDRTLAW8aSLXhWG+YrFxjv4/DccgyftMb8izrxfFk3JvEg6yXkmw45pNwPBrF/UU9dzjgJBdlIdnuwQNgJ10JyQ2oYPr41A0KZpDLggmm+zdHdlcAlSwBiYMznVY5KNv5NEOMc32004vWyFtjjgNr7tGpcE08cnpC0g1ga0FxQLqMyRK6Qc4UZ1abXTC1psKGAcbvldwdb6yEso3TnG1L8QPxY+LuZYDWUr+FY0n9htrlaJHCfWGFVk3HskS2m9OyytVdY8HtFjJWSXuy26pEPCicZCeiUZh9WennRcs3F6p259VKnTJ5rJi1RiSVhdI9B0iol5KzohBqSQujN6IeRil5fymx6GdSPyNnKZaqz1Knu48LYv059md1+4EZ4Ux8RhgcPtTm6bpyvI0NL5jWnmvDtH4ovFqmRhT2FoE34GUeuj7IyfCjAKSTl/c+wXwJ85balaQoihJCRugh19TAuoLSvg/uDE87i+PpZSH+6mR07hoZ51p4NfwbSz7Gr3o+xcOrpfjmL6XYK/rHYvyn8JLBh3+vk5eu81qeBLeiQq0rYXYY17LQqoRvFSER/47K0BuTTam07fg8A3+f6AtRLkw+5MhtodOwd8/eQQswFyB5+YultNH3BHTjCY4/8avlPxyR+vv/L7/iv/zpJ19BCeaWCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment>requestに紐づく、ステータスが完了していないタスクを検索</comment>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>6b98606d47ba62108a4393c4116d4350</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:45</sys_updated_on>
+        <ui_id>d85c87a9-9838-4369-940e-23c0e8e19551</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXy07jMBT9lSrrtEra9AG7EQhpFoAEaDYMYzmx01q4diZ2+qDqv8917KSlLVA6ZQaWvr6Pc6/PcZz7hceId+oN0igIcNgd9IOg0wmCXq+T4DCOO70kDuIo9nxP4DEFT41jTmE5wbww6xnSI45wlqEAwhChY4k0Vo/gQpjKOJ7/cJ7nsNW4s1vJiHGSU+Gd3j/4XoZzSK5p7p0uNrb0PKOI45hyyHBnajeuDBB/b9zPgrf7MAWqJRI2tcyJwRL4Hp1pKgiFUinmivreGAuCtczntSWnmFwLvjKMmNCQ0TPOM8WeIP0gMH4phbYSavfqJXJjsuZkJFlCrzPNpLAWC9RuSl6MxZVtwAyYprjguhowWAoF+WhmMBsQDlF6O5LTm6rgBRNle26TywTzeoW1zllcaKrMWVBOx5AIjeF8mRiiLJcTVgYDlnFryGHRSrmcQlHFhqKFEwO8BSPCrQuwn5fmHzhnpotLSAPBAIhxOG1kh65kkZdTmaCEF6rcyLFQNpe3LGeFfhcGpe3a9YfsiMBBJTnL9DcImFDXytLfi9rdYEWJRArCTE21xm/gJpRqqblCjPwsIAdZLKKwH+KUDJpdkqbNKDrpN0+idtpMgrTbJydhv9eLWjc0ASK5yOXyl9JYU5sh3FbHh9U5TGpn67PYd447g3cN14numc2JLjya6ADuf5KdzovPp7q3dGQbfkNMSf9VEnRX561krpGd3Jqatnl/MEMvGOXk2cdgD3BV8LUhWyOev4TXETQ1NTa+Cu0v/1X4lPQEQATZeTPBmSg/ygD0OLwNXr+8TjZ4UB7/irWlDatkm724oWXj6fBbtjzXir97gKwCbwFR486i3AG8ul+r9I66naNRt9N+H3WBOPeLGn09tR0Drt5e5ugq/yfjjzf9gV1rAeHyoab+2WE1w/fWbJuaG9rsvEuc68yyO+cvEOzIL7sXxOZ/pLpHEOrqIStWNGVkSPWqeuVFpJ5i/rhr37Gr1lDZ3l+/EqNXtdcLVzoDDaCcKjiq9WdiCI+N7esh9K35sNvhu9B0WA5vX4hV5CWeNW5qjDuBuyuC1TUcp6Mjvr/+xeetGvxO9VTz/xK/RYdS+OEP+gPI5MUPAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment>requestに紐づく、ステータスが完了していないタスクを検索</comment>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>92a78205-428b-42d8-8966-66dfb83353be</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>2f98606d47ba62108a4393c4116d4350</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:45</sys_updated_on>
+        <ui_id>18a87d1d-5a26-49f5-91c0-260b7911c06b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXy07jMBT9lU7WaZU06YvdCIQ0C0ACxIYBy4md1sJ1MrbTB1X/fa7jJC1tgdLpzMDS1/dx7vU5jnO/cBhxTpx+Enoe9jv9nucFged1u0GM/SgKunHkRWHkuI7AYwqeGkecwnKCeW7WM6RHHOEsQx6EIULHKdJYPYELYSrjeH5Xep7BVuPWbsUjxomkwjm5f3CdDEtIrql0ThYbW3qeUcRxRDlkuDW1G5cGiLs37hfB232YAtUSCZs6lcRg8VyHzjQVhEKpBHNFXWeMBcE6lfPaIikmV4KvDCMmNGR0jPNMsWdI3/eMX0KhrZjavXqJyjFZczxKWUyvMs1SYS0WqN1MeT4Wl7YBM2Ca4JzrasBgyRXko5nBbECUiJKbUTq9rgqeM1G0V27yNMa8XmGtJYtyTZU5C8rpGBKhMZwvE0OUyXTCimDAMm4NOSxaCU+nUFSxoWjh2ABvwYhw6xzsZ4X5DktmuriANBAMgBiH00Z26CrNZTGVCYp5rooNiYWyuZxlMSv0Kzcobddlf8iOCBxULFmmv0PAhJatLN29qN3xVpSIU0GYqanW+A3chFI/cwgmi0Xo93yckH6zQ5KkGYaDXnMQtpNm7CWdHhn4vW43bF3TGBi0XD4qjTX9ZmODbUEcM/Vhgjpd73jfae0M3jXCUlovbKW0/KNJC+D+J3FpmX8+bb2nFtvwO5KJe2+SoLM6b5VKjezk1jSzTfWDGXrOKCcvrvw9wFXBV4ZsjWj+Gt6SoImpsXH3t7/83f8p6QmACLLzZoIzUXx6AehxeOu9fXkNNnhQHP+KtYUNq3ibvbih08bz4bdsca4Vf/cAWQXeAKLGrUW5A3h1v1bpS+oGR6Nu0P4YdYE494safT21HQOuXljm6Cr/Z+OPN/2BXWsB/vKhpv7pYTX9j9Zsm5ob2gw+JM51Ztmds1cIduT32ytic/+mukcQWtZDVqxoysiQ6lX1youkeor50679kl21hor2/vgtGL6pva6/0hloAEmq4KjWH4M+PDa2rwfftebDbocfQtNhMbx9IVaRF3jWuK4x7gReXhGsrlFyOjzi++tffN6qwe9UTzX/L/HzcyiFH34Dgk+v5qsPAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment>問い合わせ回答が入力されるのを待機</comment>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <generation_source/>
+        <order>17</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>6398606d47ba62108a4393c4116d4351</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:45</sys_updated_on>
+        <ui_id>a396b086-2039-4ae6-a4fd-e59c3fa80758</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XW2/bNhTHv0qgZ9MTJUqi8lbEDhZgTQbH6zAUhUCRhzEBWXJ0SeMF/u6jZMqWrzUSN22BvVmHPOT/XH461ucXSwnr0iIhB8oIpgF2bBvbvu9yhuPY9Xlsx0CsnpWyKeidOfAsF/r5iSVVbXh5ITjATAqKPCElIiQMUEgcibgtvUCEOPB90h81fouF9hSqmCVs/skcoC18ohKRQ2pdfv7Ss2Ys13eVkFuXL1tL5XwGUcJiSLTjIOPVFNLy4magzzg1jtZ71AayHVh9h34W5vRI1Ua9VOvBPQueS0gF6NskSwroWVOWClZm+dy6LPNKG3Jg4i5N5qsdE5WWy0Cn7LlQ/+rjXafeJ0FHxk0SVo+RSVCbm0xxuJuVKkuXlpLFSZu4LKmm6e0ygjq1IFmVlJ3UVoU+D2a15FrEUqG8n2RfR+191yptgjNqk4yzZPXEyjJXcVVCUVejUuN92Vma/9hbF6kSXcqoER0VWZU38Y6GV3ejQfT3h/HV78NRNBrej0c3V+Nh7QEJNEdP2Wym0odolmdPqlGo4532HxL90JdJ9lUHVqiHtM94nZy+rgLrX2v7oDF/YrmqL/2oj9HOtcq/UvVYwU3TKVJiF/s+wth2EcGxj0IKHrLBY8RziO/5jrVoqhI9VnVClvk1mYyaYiyDahpIby14rmblBy3mCVb5Wxrr3JkG07/2bFwsFr2WRe9oD7N1y3auX/P4HJWTJNIxR7Zt+zpF0yzKQYddlLvsDfTqxWi1+joOx7WMi9uljFND2HA+EJIhccNmQHSOg2gsp5BI7R9DolH0dhQ30rNJ4mZlimjZeEZ0c+p74eZgGlISu8iNiYdIqAcFtSlBBJjNPUcEBPNv4nYAsjU5x9/+ct1mPEuFqqMoOuRUkUofK5XPNS/FTK/Bzf3t3Xj48c/xP7vofGP361C66uo6Naa9zvsCNTxt2AxP7rkGG9FvnV97tG2kZ5OnjQy/CzcgqB97NkUgKUXEDSgKseMg32cCY8KFtM8wplYE2eJYt8nO/8BSTSGrykgm7KHDkL0LSvueeeVw0VX97doccarG1nmYNi9Ao/WgeMNFnGUJsHQNBTnbkCG/+pBZ52ZrwnTL8y5EcM6oHhkMhS4HRPyYIyq5RC7EnnS9mMaB/eZJwo/3WLjbSqLKWVOzNQvn/NRZn36qvj2uhyUbApoKde0GBO9/EFoQdlK09e2zXvheNEy034DNi7qSmr5dPgCzwIvrzxmGiBNixPTnOAp9CIBI6rssfDMfFB/tP7nbbAWfgKgS+D58rEraAnKCwNb3fq3ssGYDSN65x7Dhn/FLZPuvE5+mXRH7SOmo/0mJ6eZsE5Zu1d5ndjgOdgVwhIX+S0Uc30HUJQEKQhrbRPdF7MKr2fjyH8TaAT1NEwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>アサイン先をマネージャーに変更</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <generation_source/>
+        <order>18</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>2798606d47ba62108a4393c4116d4351</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:45</sys_updated_on>
+        <ui_id>2ea74923-f81e-4430-92dd-936ea4d7089b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UUWvbMBD+K8HPiZFjx2nyVgiBPayFbPSl64RsnROBbLmynCYz+e872XKatlsXSmAM5jeddHff993nu288wb25FwEnwSyI0zAIwzEh46soSOIwCcY8ZACBN/QKlgO+1JAqzfG8ZbK2gaaJgmnAMn41mvAsG0XRbDqaReNslJJsMuWzYBrHkb9q8w4HzOSiKiXb37kCGEk3QnINhTe/fxh6JdPYy4D25s2rK7MvgUqWgMTEhUrrHAoz+LTAGufy6LNXPZHXxGwPPHNXnQobxCuLJyBDD3YGCg7YLmOygqGXs4Izo/TemxtdY0AD47eF3B9fbERhOqY521XiB9aPiH2XAVJLnQrHI3UK9eIokcJtaYQquohhieyVU7LOi5uOgtUWMlZLc6JtXWE9KC1kC6JDmH3ZqKdV328pipadQytVyuTxxIzRIqkNVHYcIKEVJWdlKYo1LbXaijYZoeT+WuLBz6R6wp6VWBc+Sy1uHwVi/hLjizZ8x7SwJD5jGUw+tOTpY237djQcYNpybgnTdlD4tEq1KM01Ft6Cg3kYOiMnk/cMkM6e531S89nMO2o2kiIoSgiJkUOuqIbHGirz1rgLvB2sjrcfM/FXC2Nw08E4l8KL5N9QcjZ+EXMunlzMxVd/ycUO0T9m4z+Zl4zf3V4nk279Wp0Yl1UWD3Bq1LeakJA3TVUnloGPg2Vr0BQl1AI38HcEi3SZ7B46ewN/a/DLFP3gfwE5QjEw6MAMz1aoL7AUIHn1C8n6H8M1oFvX4LjiL/Z3BDFpv/+b/oKb/uEn9jyuyLQIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment>承認処理の実施を待機</comment>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <generation_source/>
+        <order>19</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>e798606d47ba62108a4393c4116d4351</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:45</sys_updated_on>
+        <ui_id>e2286518-b739-4e24-b22d-782c3762d8c9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227jNhCGXyXVdeiSEiVRuVvEDhqg3QCOu73YLgSKHMYCaMmrQzZu4HcvJVG2HDuukWTTLtA7a8gh/zl8Guvzo5NK58KhkQDGKWEhcTEmOAg8wUmSeIFIcALUOXcyvgCzswCRF9I833NdN4bHR0pCwpVkyJdKIUqjEEXUVUhg5YcyImEQ0NG09VuvjadMy6Xmq0/2AGMR81TLAjLn4vOXc2fJC3NXBYVz8fhkqVotIdY8AW0cx7moF5BVZ9djc8apcfTe0z6Qp4E1d5hnaU+P08Zolho95NyBhwoyCeY2xXUJ586CZ5JXebFyLqqiNoYCuLzJ9GqzY55mVRfogj+U6V/meM9t9ikwkQmbhM1jbBPU5yZPBdwsqzTPOkvFE90nLtf1IvvYRdCkFhSvdTVIbV2a82DZSG5EdArV7Tz/Nu3vu0qzNjirVueC680Tr6oiTeoKyqYadTo7lJ3O/OvBuqhUm1LGrei4zOuijXc6ubyZjuM/Pswuf5lM4+nkdja9vpxNGg/Q0B694Mtlmt3FyyK/T1uFJt7F6E6bh5HS+TcTWJneZSMumuSMTBX46MrYx635Ey/S5tLfzDHGuVH5e5Z+reG67RSliEeCABGCPURJEqCIgY8w+Jz6Lg38wHXWbVXir3WTkC6/NpNxW4wuqLaBzNZSFOmy+mDE3MMmf52xyZ1tMPPrwMb1en3es+gf7WG+bdnB9VseH+JqrmMTc4wxDkyKFnlcgAm7rPbZG5vVs+lm9WUczhoZZx87GaeGsOP8TEiWxB2bBdE9DqK1nEIiw/8OiVbR61HcSc8uibuVKeOu8azo9tT3ws0lLGI08ZCXUB/RyAwKhhlFFDgWvitDSsQ/4vYMZFtyjr/91bbNRJ7JtImiHJBjhJvQuf7pzxpjT1poQO5jc2TnyxC6HOo5NZaDzocCtBzt2CxH3lsNNGreNj/2SNtJzy5HOxl+F15AsiDxMUOgGEPUCxmKiOuiIOCSECqkwm8wnjbkYHms29Tg/1+VLiCvq1hpfjdgB+9D0r9fXjhUTFV/vrJHnKqxd55k7YvPan1WvOUiyXMNPNtCQd9suNAffbhsc/NksgzL8y5ECMGZGRUcRZ4ARINEIKaEQh4kvvL8hCUhfvUEEcd7LNpvJVkXvK3ZloW3/MTZnn6qvgOuz0u2BLQVGtotCP7/IPQg7KXoyTfPduF70TA3fmO+KptKGvr2+QDCQz9pPmM4om5EEDef4SgKIASqWODx6NV8MHK0/9R+s5ViDrLW8H342JS0B+QEgb3v7VbZ85otIMXgHstG8IZfIE//OolFNhRxiJSB+v8oMcOc7cIyrNr7zA7XJZ4EgYg0f6moG7iIeTREYcQSTE1fJB68mI0vfwOl8gYBRRMAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=db98ec2d47ba62108a4393c4116d4361^sys_idNOT IN9798606d47ba62108a4393c4116d434a,1398606d47ba62108a4393c4116d434b,db98606d47ba62108a4393c4116d434b,1798606d47ba62108a4393c4116d434c,5f98606d47ba62108a4393c4116d434c,9798606d47ba62108a4393c4116d434d,ef98606d47ba62108a4393c4116d434d,2b98606d47ba62108a4393c4116d434e,6398606d47ba62108a4393c4116d434f,ab98606d47ba62108a4393c4116d434f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">485a970147fa22108a4393c4116d437a</block>
+        <comment>タスク作成フラグの初期化</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned>task_create</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>9798606d47ba62108a4393c4116d434a</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:16</sys_updated_on>
+        <ui_id>37f1fd4c-74ba-483e-890c-ea1467aef05e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V227bMAz9Fz0nnp24ub0VKAIUaFdgy/oyFAYt0YlQWXJ1SZoF+fdRtpNuQfYF65t1eDs8JOEDM8E3wbuVuXVOrjVb/HwZMKkjRt8HpqFGtmAe3GvBLYJHNmBbUCGiKX0L6RoF++ceqkC56MI3UgmLfcIGLOXxaNnicGHy+wYLBSUqil7ZgF+WfQopCMmq+Qz5SOTTEiajLJ1BPp6PeZ5lE5GPJzPyOwX/zfEq8ViMwNIYhaAJMFZEUumA4btHLZBqti0MWA1agDd2f0Yoi3jS6gPYSO0pHYvO707+otx5Gv0qpP44drbzs+i16mC+MZLjU+Ol0R3ioVR9DDcq1Ppr10NUGSsIyl+q3MN312cQHJXEJrYVefakq+8bs/t24rSUulWgNyrDQZ1f4L2VZfDo4tyCXF3K10EP16aHCmsqW9TQNFKvi8aarWxLUXN1slb0SCpldkQxbl4CPCqRkOaQLAm/a+FnsDLK8khpKDiW/KHlW8D7uB2cp+kcMRtW5ZwP87GohgCT6RCzKYzmN3jDS86O7QiKtxA768TsNSk65cnBcSsbf0sUtti3f3yJi95V726hXch/rdbnTXzexH9xEwK5dMRqFSncn/4U0bCn/ZL8T2hn7Gvs5wM7/gadUvA0cwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">77935f8947ba22108a4393c4116d43a5</block>
+        <comment>タスク作成されるまでループ</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>1398606d47ba62108a4393c4116d434b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:16</sys_updated_on>
+        <ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uz2sTQRj9V2TPy7LJmqbkVpSCoBZs6UXLMjszmwydnVlnZpPGkEM2F7UeVBAvBQ+epAe9Cop/zEj9N/xmf6TFNlikR3Paed9833vvm0dmnixMXhi9J7e0ZkPhDR4f+B4TDoPvmSdQRr2Bh6UgzDAp4grwvTHihSvY8octv9ry88/vJ2fPX9vlO7v8ZMsvdvHq1+mxXXy0iw+2fGGXp3b5zS7f2/Lt2csTu3hjy2MYQ5jOOZru38w0PGKcKNq4yJECrYYqbzD7o2SmOY05SigH0l2jmBhCOyNwSgjq4iS83Y/CqBOF4Uani7v9KIXfBur3QrjXNt5pl3LrfoX4a7fl+ADXLZNUxMnqhKHv0SNDBaHAnSKuqe9lSBBkpJquEEUR2RH8HBgxYWCe5y4fafYMhnd7PXcxpWAS07q4OsbNnmsYjyTDdCd3CmvEoIQ3PVjyIhMPayPuhWiKCm7aFwKk0DCP5k60U9FISndHcvKoJdxmonLYFLnEiK9OyMAeksJQ7V6GcprBoDhDeQ7biXMlx6xqBi1ZMORwCFIuJ0DqIhog7IQHsCMUbAN+t4L3kWLOxQMYA83zyn38tHC8tY9GcVybhgsaK5abLRg3po24uX858hfSPptVQsYNV2CQPowxPI+h8/mTIgwjYlRBLwf7+o03kWHS70Sb6boMb+KrMnxFetcHt/u34Doz18xt6Gb9D24bXHhCHdfJbLxV5P8c6AOX3ppB18EhFDMNQvYcdq/9q3eFKSSA4YvQRKpDZ+Ecm/8GyHNEFTQGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">33935f8947ba22108a4393c4116d43a6</block>
+        <comment>5分待機</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>db98606d47ba62108a4393c4116d434b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>4e658306-d322-426e-93fa-c93faaff3e80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YWY+bMBD+K4jnNLUhwCZvVbeV+tBDbbQv1QoZMyRWHaDG7DZd7X+vbQxhE5K9sr2lSIlnzJzfDDO5cotalrWs5sWLqmKL3J19Ph+5LNc09fvKzckK3Jmb1oJIVuSxXJfgjtwLwmtNh28lZ5TJuL2geCmrSk7WZ/bKK3vF6V2hS8ZTAVZdSYTSIkG4s6stllYXc5IAV5JeLgtGtXaWqtNkGvnBCZ5EPvKxj1ASYgjDSRQmWUiik0Ddax88tZqdeWP9HqfM10xZYNUUItU2YYRGylEJeQpKcUZ4BSN3RfKUyEKsO4oAkr7P+YawZLlU8lx9+VvFvivhE6TvZaAcpNDwumNsA9eQGyuaJLR+DIXyUCasA+h6tJHxEbhiX8CQDGF5AzJwX8YHEBRySRaDUsqOOyDHu1ZZTSEjNZcvj+ciPoKL3pFc9LWLTfrel4Y1c30NL5Jwm3Na8HqVv2tg6HYBOTtUVc2V09uLq66UVVBquGr8WTBmn5bF5ccWa69Zbmy1TF5QwrsTkVKwpJY6NVcucFgpQfGKlCXLF3EpigtmHlZurMYLrg7jjBeXSqluIWNCtSFjVR1k/FrRTw35jAimA/BWiVEPXxvgx19rrbcJgbU4NgHTFyoqWClfUJ0va5xOka3eXg4kW4GITdeKlVrQ5162dnvSg1vQqZL+fN6IN10oyXAa4hAnkR96qgv5ExpSCKcAGJOph3pdqAcpY7BjDHa0wY61+M6u2VZlgm/osWU8Qc8ysu7TtDrU3wv0fwpyVeKruIGm9c0oPwKim1xvkv80EH6TS1g0fmgAnyDf99GUBn7UAThNAbIsSrAHeBDAG6gO2GyxyTo9/zH5p2Ny4BWIpxF6hrD6OAjNEJ4htAtS7LxluXL94f12o9igFTI8Cei+oS+BgaFvG6s9X2520d2B4BcOfv/x+hi87kx5caHU6qz1EEwyaUzZwmxLPsaOklIywSjYA1cv7MF1bkYCsT26Oj3D7+7ink3G/202mTbI27kY2lgSyArRfxl2hG74P7xT3KIM30uZ9+jpvsPd4ETfcrfqWIr6dyzj1kK6jg9tWL1rFpob0N1W8ze39Ac3gJ+8F+DMC9K9lR/5Byp/dx+4g0+3LQSTv+Bd9sgaGH7ljP652qjoEtKaP1EldJlpKyFLgkANbXsqIfRujmwqAY5cgpMVXEVWn3rm7nPDxk30VFvYB0eEve/dhD1d5X0jhkrg04b9L4x1Dx3fzjUSG0lVA6kUKKuUwrmmvWn/jtaMtQIBo33SZSG+aFM3tOsfA2IsstgWAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">445a970147fa22108a4393c4116d437c</block>
+        <comment>完了していないタスクが0件ではない場合</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>1798606d47ba62108a4393c4116d434c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>dd2ce80b-63ca-40fc-b4d0-c4e671b481cf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXW/TMBT9K5DnNHKSpiR9m4YmIQGT2LQXmKIb22ktHDvYTrtS9b9znY+2Yp1AE4+82ef63nvOyVH2ge5c2zl7r6+sFSsVLL8+hoFQHsPzPlDQ8GAZUK2YcEKrsgfCYAOy8wU8MmFbCbuHE0LXQjLDx2ktGOxx3ATL/W8lt2t5KaHiEhvvnBFqhe2C4a0mUMcFjWmaLNKEkCSfx9UireKEpcAhxXdT4/VE7s3HHglfZO33IW6nTdowTysmYcCfHFeM4+oapOVh0IBi4LTZHRHDgd0qeQLWQrlBcQNPVvzE2UmW+Yc1R410tON4LUerJpe0oPy29QQHxEElJwu17Br1edDhTeY1dNKdmdxZnMdbT9qzGCnVd2u9/TItvBGqFzgWpaYgjzdwaEPVOW79h+GSNziobKBt0ZyyNXoj+mbk0kQriZeolnqLS31SIqCeeIQeQXSD+PsefgAjvIpPOAabB5oVWEHLPlU4zhmUcOhtKX90ntAgcJRSDm7gA0uNaN0V7tnwkfUhfB7JszTu9yzPaP4OilmRp/lsni7wNCd8lqSU8JzHRZbF0bXulDsc3n7rCEkZeZ7hV8/5F8kvIKuzmGSXkz9fXEr+hcy/HPfkD3H3H+gv004I+R/387gLWw6xHbX1y1+d9kcf7WGDHXLDOBUWidx77MP0n/aFHQZA0HNoq813L+GEHX4BA1wr6/EFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c85a970147fa22108a4393c4116d4395</block>
+        <comment>タスク作成フラグを立てる</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned>task_create</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>dd2ce80b-63ca-40fc-b4d0-c4e671b481cf</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>5f98606d47ba62108a4393c4116d434c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>56e8f7dc-bc49-4f23-8bc0-dcb579a719e2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VyW7bMBD9F55t17IVb7cAgYEAbQO0bi5FIIzIkU2EIhUudlzD/94ZS3YWpF/Q3MQ3y3vzOIQOwqXYpBhW7joEvbZi8fuhJ7RljL4PwkKNYiEihMdCeoSIoie2YBKjGX0rHRoD+/sOij5xhtxoozx2/Rrw1CaiF4vDu1DcN1gYKNFQ8YqKvyzBBG6hFTNU8xnKkcqnJUxG2XAG+Xg+lnmWTVQ+nswo71z8VuKHupmMwNI5g2AJcF6xqGFP4HNEq5A4K+bviRqsguj8/oJQF3VnzQuw0TZSO8HJz0H/od75kPMqpPkktrHLseisamG5cVriXRO1sy0SoTRdjXQm1fZ7OwObjBUkE88mV51FHXzz9grO0RSIEhsei3V2oqufG7f7cda01PbkQBc0ToK5nCBGr8sUMfC9Jb16b18Lff3o9tBgTbRFDU2j7bpovNvqExUNVw/Whg6DyrgdSeTFG4BkJwbkOQyWhN+c4Hvwmm35Rm2omCl/Wf2U8Ja3Q8rhcI6Y9atyLvv5WFV9gMm0j9kURvMrvJKlFMfTFRRPiSdrzew8KVrnKSFIr5t4TRK22I1/fOA9b9nbp3BayH+t1ueT+HwS/8OTUCh1IFUrlnB7/k9wYE/7peVraOf8I8/zgh3/AhCDy+BxBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c05a970147fa22108a4393c4116d4396</block>
+        <comment>タスク完了フラグの初期化</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned>task_complete</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>9798606d47ba62108a4393c4116d434d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>c345c0be-2828-47a0-b304-930cb0424376</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V227bMAz9Fz0nmRO7ub0VKAIU2FZgy/oyFAYt0YlQWVJ1SZoF+fdRtpMOQfsF65t1eDs8JOEjMzHYGPza3HovN5otfz8NmNQJo+8j09AgW7IA/rnkprEKA7IB24GKCc/oW0hvFRwee6gG5ZML30olHPYpLTjKFNCx5fHKFA4WSwUVKopeu4hfVn0KKQgR+WKOfCKKWQXTyTibQ5Evcl6Mx1NR5NMp+Z2Dr1l+QD4VJLgyRiFoAowTiVg2YPgaUAukum0bA9aAFhCMO1wQhyAetHoDtlIHSseS86uXfyh3kSW/GqlHjp3t8ix7vTqYb43k+GCDNLpDAlSqj+FGxUZ/77pISmMNUYVrpXv47v05RE8l0aa2Es+edP1za/Y/zpxWUrcK9EZlOKjLC0JwsooBfZpdlOtr+Tro63sTRIUNlS0bsFbqTWmd2cm2FDXXjDaKHqNamT1RTPs3Ap6UGJHmMFoRftfCj+BkkuUbpaHgVPKXli8R79OGzMQCb+ZVPZwLkQ2L8aQaLvKbYjgDLiaYoRDFnJ3aEZQvMXXWidlrUnbKk4PnTtpwSxR22Ld/ekrL3lXvLqJdyo+X6/MyPi/jv7kMgVx6YrVOFO7Pf41kONCGSf4vtDfuOfXzhp3+Ai2nocV/BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c85a970147fa22108a4393c4116d4396</block>
+        <comment>タスク完了されるまでループ</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>ef98606d47ba62108a4393c4116d434d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>92a78205-428b-42d8-8966-66dfb83353be</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTWsTQRj+K7LnZdlkTVNyK0pBUAu29KJlmZ2ZTYbOzqwzs0ljyCEbELS9KIgXwYMnKahXRfDHjB9/w3f2Iy22wQ96NKed5533fZ7nnYfMPFmYvDB6T25pzYbCG9w/8D0mHAbfM0+gjHoDD0tBmGFSxBXge2PEC1ew5RdbfrTl+2/vTr5+emyXL+zyrS0/2MXJj9Nju3hjF69t+cQuT+3ys12+tOXz709f2cUzWx7DGMJ0ztF0/2qm4RHjRNHGRY4UaDVUeYPZLyUzzWnMUUI5kO4axcQQ2hmBU0JQFyfh9X4URp0oDDc6XdztRyn8NlC/F8K9tvFGu5RrtyvEX7stxwe4bpmkIk5WJwx9jx4ZKggF7hRxTX0vQ4IgI9V0hSiKyI7gZ8CICQPzPHf5SLNHMLzb67mLKQWTmNbF1TFu9lzDeCQZpju5U1gjBiW86cGSF5m4WxtxL0RTVHDTvhAghYZ5NHeinYpGUro7kpN7LeE2E5XDpsglRnx1Qgb2kBSGavcylNMMBsUZynPYTpwrOWZVM2jJgiGHQ5ByOQFSF9EAYSc8gB2hYBvwmxW8jxRzLu7AGGieV+7jh4XjrX00iuPaNFzQWLHcbMG4MW3Ezf2LkT+X9tmsEjJuuAKD9GEMKnMOOZvPHxRhGBGjCnox2n/TehU5Jv1OtJmuy/EmvizHlyR4fXi7vwuvM/OH2Q3drP/hbcMLT6jjOp2Nt4r8n0N94BJcM+g6OIRipkHInsNutX/3rjCFBDB8HppIdegsnGHznxfyX7o4BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c05a970147fa22108a4393c4116d4397</block>
+        <comment>5分待機</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id>92a78205-428b-42d8-8966-66dfb83353be</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>2b98606d47ba62108a4393c4116d434e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>70d04b8b-e568-41f8-b80d-6d948586bee0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YWY+bMBD+K4jnNLUhwCZvVbeV+tBDbbQv1QoZMyRWHaDG7DZd7X+vbQxhE5K9sr2lSIlnzJzfDDO5cotalrWs5sWLqmKL3J19Ph+5LNc09fvKzckK3Jmb1oJIVuSxXJfgjtwLwmtNh28lZ5TJuL2geCmrSk7WZ/bKK3vF6V2hS8ZTAVZdSYTSIkG4s6stllYXc5IAV5JeLgtGtXaWqtNkGvnBCZ5EPvKxj1ASYgjDSRQmWUiik0Ddax88tZqdeWP9HqfM10xZYNUUItU2YYRGylEJeQpKcUZ4BSN3RfKUyEKsO4oAkr7P+YawZLlU8lx9+VvFvivhE6TvZaAcpNDwumNsA9eQGyuaJLR+DIXyUCasA+h6tJHxEbhiX8CQDGF5AzJwX8YHEBRySRaDUsqOOyDHu1ZZTSEjNZcvj+ciPoKL3pFc9LWLTfrel4Y1c30NL5Jwm3Na8HqVv2tg6HYBOTtUVc2V09uLq66UVVBquGr8WTBmn5bF5ccWa69Zbmy1TF5QwrsTkVKwpJY6NVcucFgpQfGKlCXLF3EpigtmHlZurMYLrg7jjBeXSqluIWNCtSFjVR1k/FrRTw35jAimA/BWiVEPXxvgx19rrbcJgbU4NgHTFyoqWClfUJ0va5xOka3eXg4kW4GITdeKlVrQ5162dnvSg1vQqZL+fN6IN10oyXAa4hAnkR96qgv5ExpSCKcAGJOph3pdqAcpY7BjDHa0wY61+M6u2VZlgm/osWU8Qc8ysu7TtDrU3wv0fwpyVeKruIGm9c0oPwKim1xvkv80EH6TS1g0fmgAnyDf99GUBn7UAThNAbIsSrAHeBDAG6gO2GyxyTo9/zH5p2Ny4BWIpxF6hrD6OAjNEJ4htAtS7LxluXL94f12o9igFTI8Cei+oS+BgaFvG6s9X2520d2B4BcOfv/x+hi87kx5caHU6qz1EEwyaUzZwmxLPsaOklIywSjYA1cv7MF1bkYCsT26Oj3D7+7ink3G/202mTbI27kY2lgSyArRfxl2hG74P7xT3KIM30uZ9+jpvsPd4ETfcrfqWIr6dyzj1kK6jg9tWL1rFpob0N1W8ze39Ac3gJ+8F+DMC9K9lR/5Byp/dx+4g0+3LQSTv+Bd9sgaGH7ljP652qjoEtKaP1EldJlpKyFLgkANbXsqIfRujmwqAY5cgpMVXEVWn3rm7nPDxk30VFvYB0eEve/dhD1d5X0jhkrg04b9L4x1Dx3fzjUSG0lVA6kUKKuUwrmmvWn/jtaMtQIBo33SZSG+aFM3tOsfA2IsstgWAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8c5a970147fa22108a4393c4116d4397</block>
+        <comment>完了していないタスクが0件の場合</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <parent_ui_id>92a78205-428b-42d8-8966-66dfb83353be</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>6398606d47ba62108a4393c4116d434f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>c7519caf-6def-4e7b-82e1-e098176b28e9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8PPjpHt2E3yVjoKg22FtfRlK+ZakhMxWfIkOWlm8t935Y8krCkbZY97k87Vvfec44O7QLeuaZ190NfWirUKVl+fwkAoj+G5CxTUPFgFVCsmnNCq6IEw2IJsfQGPTNhGwv7xhNCNkMzwcVoDBnscN8Gq+63k9g0vJJRcYuO9M0KtsV0wvFUEqnhJY5omeZoQkizmcZmnZZywFDik+G5qvJnIvfvYI+GrrP0+xO20SRvmacUkDPiz44pxXF2BtDwMalAMnDb7I2I4sDslT8BGKDcoruHZip84O8ky/7DiqJGOdhyvxWjV5JIWlN81nuCAOCjlZKGWba0+Dzq8ybyCVrozk1uL83jjSXsWI6XqfqN3X6aFt0L1Asei1BTk8QYObShbx63/MFzyGgcVNTQNmlM0Rm9F34xc6mgt8RJVUu9wqU9KBNQTj9AjiG4Rf9/Dj2CEV/EJx2DzQLMEK2jRpwrHOYMSDr0txY/WExoEjlKKwQ18YKkRjbvGPVs+sj6ELyN5lsauixewuGIxm2WQ5LP5sspmy5iSWZKT8moZ4zEvoxvdKnc4fGsJSRl5GeG3jvkXuV9CVmUxyS7nfp5fyv2FxL8e9uQPYfef5y+zTgj5H/bzsAtbDKEdtfXL35z1Jx/sYYMdcsM4FRaJPHjsw/SX9oU9BkDQc2inzXcv4YQdfgFBwUND7wUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">845a970147fa22108a4393c4116d4398</block>
+        <comment>タスク完了フラグを立てる</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</flow>
+        <flow_variables_assigned>task_complete</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>15</order>
+        <outputs_assigned/>
+        <parent_ui_id>c7519caf-6def-4e7b-82e1-e098176b28e9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>ab98606d47ba62108a4393c4116d434f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:17</sys_updated_on>
+        <ui_id>73841052-b3ab-4bd1-a15d-2796abb0c516</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V227bMAz9Fz0nWZy4ub0VKAIU2FZgy/oyFAYt0YlQWVIlOWkW5N9Hxk66BesXrG/W4e3wkIQPwjXJNymu3G2Mem3F4udTT2jLGH0fhIUaxUIkiM+FdLU3mFD0xBZMw3hG30pHb2D/2EEpNOwhN9qogF1GD4ESJQxicbgypb3HwkCJhoJXFPxpCSZyCq0IUeP5DOVI5dMSJqNsOIN8PB/LPMsmKh9PJuR3Dr4m+Q53Lkhw6ZxBsAS4oJjYsCfwNaFVSHUr5tATNVgFyYX9BQkI6sGaN2CjbaJ0gp1fo/5FufMh+1VIPUpsbZdn0cnVwnLjtMQHn7SzLZKgNF2MdKap7de2CxYaK2hMOgtddTJ18N3fYzhbm0gl0XNbzLMjXX3fuN23M6elticFOqNxEszlBSkFXTYJI8+u0atr+Vro878miAZrKlvU4L2268IHt9WnUtRcPVgbegwq43ZEkddvAJKVGJDmMFgSfneCHyFoluULpaFgLvnD6pcG73lDpmqON7Oy6s+UGvbzbFT25+ObvD8FqUY4RKXymTieRlC8NNxZK2anSdEqTw5RBu3TLVHYYtf+8Yl3va3eHsRpKd9fro/D+DiM/+UwFEodidWKKdyf/xls2NOGafkntHPhmft5w46/Ad22m+Z9BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=db98ec2d47ba62108a4393c4116d4361^sys_idNOT IN1f98ec2d47ba62108a4393c4116d4368,d398ec2d47ba62108a4393c4116d4366"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=cc009ee1-fb9c-43df-aa67-e17a295e5cbc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_create</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>task_create</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</model>
+        <model_id>db98ec2d47ba62108a4393c4116d4361</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_db98ec2d47ba62108a4393c4116d4361</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>1f98ec2d47ba62108a4393c4116d4368</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=7d9e58bf-8dd0-412b-9354-7acd2e0edd48</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_complete</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>task_complete</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</model>
+        <model_id>db98ec2d47ba62108a4393c4116d4361</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_db98ec2d47ba62108a4393c4116d4361</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>d398ec2d47ba62108a4393c4116d4366</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>manager_userid</element>
+        <help/>
+        <hint/>
+        <label>Manager Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_db98ec2d47ba62108a4393c4116d4361</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>9398606d47ba62108a4393c4116d4344</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="app 0008" source="x_thl_app_0008">137fe56f47e662508a4393c4116d4336</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:00</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>trigger_sysid</element>
+        <help/>
+        <hint/>
+        <label>Trigger Sysid</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_db98ec2d47ba62108a4393c4116d4361</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:31:00</sys_created_on>
+        <sys_id>9f98606d47ba62108a4393c4116d4345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="app 0008" source="x_thl_app_0008">137fe56f47e662508a4393c4116d4336</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:31:00</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=79471000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>7e729f4947ba22108a4393c4116d4320</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>inquiry_task</internal_name>
+        <label_cache>[{"name":"4171afd8-5dff-4497-942f-c0f57d917664.Record.sys_id","label":"1 - Look Up Record➛Demo Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_thl_app_0006_demo_request","column_name":"sys_id","usedInstances":{"d85c87a9-9838-4369-940e-23c0e8e19551":["conditions"]}},{"name":"flow_variable.task_create","label":"Flow Variables➛task_create","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","usedInstances":{"b20232a2-ea29-46bc-973b-3fe16ca4c0ad":["condition"]},"attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"cc009ee1-fb9c-43df-aa67-e17a295e5cbc"}},{"name":"subflow.trigger_sysid","label":"Input➛Trigger Sysid","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"4171afd8-5dff-4497-942f-c0f57d917664":["conditions"],"63fbc958-e81f-4d76-a119-1eba53117aec":["conditions"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d6316453-3b2f-44d3-8743-b07327b9e630","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"4171afd8-5dff-4497-942f-c0f57d917664.Record","label":"1 - Look Up Record➛Demo Request Record","reference":"x_thl_app_0006_demo_request","reference_display":"Demo Request","type":"reference","base_type":"reference","usedInstances":{"18a87d1d-5a26-49f5-91c0-260b7911c06b":["conditions"],"659a9656-ab34-4ed8-b8c7-10ae4f4e5a4f":["record"],"a396b086-2039-4ae6-a4fd-e59c3fa80758":["record"],"2ea74923-f81e-4430-92dd-936ea4d7089b":["record"],"e2286518-b739-4e24-b22d-782c3762d8c9":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d85c87a9-9838-4369-940e-23c0e8e19551.Count","label":"6 - Look Up Records➛カウント","reference_display":"カウント","type":"integer","base_type":"integer","usedInstances":{"dd2ce80b-63ca-40fc-b4d0-c4e671b481cf":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"flow_variable.task_complete","label":"Flow Variables➛task_complete","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","usedInstances":{"92a78205-428b-42d8-8966-66dfb83353be":["condition"]},"attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"7d9e58bf-8dd0-412b-9354-7acd2e0edd48"}},{"name":"18a87d1d-5a26-49f5-91c0-260b7911c06b.Count","label":"13 - Look Up Records➛カウント","reference_display":"カウント","type":"integer","base_type":"integer","usedInstances":{"c7519caf-6def-4e7b-82e1-e098176b28e9":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4171afd8-5dff-4497-942f-c0f57d917664.Record.approval","label":"1 - Look Up Record➛Demo Request Record➛Approval","reference":"","reference_display":"Approval","type":"choice","base_type":"choice","parent_table_name":"x_thl_app_0006_demo_request","column_name":"approval","choices":[{"used":false,"label":"Not Yet Requested","reference":false,"image":"","rawLabel":"Not Yet Requested","selected":false,"missing":false,"value":"not requested","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Requested","reference":false,"image":"","rawLabel":"Requested","selected":false,"missing":false,"value":"requested","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Approved","reference":false,"image":"","rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"task","dependent_values":[""]}}],"usedInstances":{"36d6db6e-a58a-43e1-8a09-bc15d7c8c8f5":["condition"]}},{"name":"subflow.manager_userid","label":"Input➛Manager Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","column_name":"","usedInstances":{"63fbc958-e81f-4d76-a119-1eba53117aec":["conditions"],"2ea74923-f81e-4430-92dd-936ea4d7089b":["assigned_to"]},"attributes":{"uiType":"string","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"a6da0e12-774b-400f-8bdf-3b772679db49","sourceUiUniqueId":"","sourceType":"","sourceId":""}}]</label_cache>
+        <master>true</master>
+        <name>Inquiry Task</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dafae4ed47ba62108a4393c4116d432b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <type>subflow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=dafae4ed47ba62108a4393c4116d432b^sys_idNOT IN16fae4ed47ba62108a4393c4116d432c"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>dafae4ed47ba62108a4393c4116d432b</id>
+        <name>Inquiry Task</name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>16fae4ed47ba62108a4393c4116d432c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=16fae4ed47ba62108a4393c4116d432c"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=dafae4ed47ba62108a4393c4116d432b^sys_idNOT IN16fae4ed47ba62108a4393c4116d4348,1efae4ed47ba62108a4393c4116d432c"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d6316453-3b2f-44d3-8743-b07327b9e630</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>trigger_sysid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Trigger Sysid</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</model>
+        <model_id>dafae4ed47ba62108a4393c4116d432b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_dafae4ed47ba62108a4393c4116d432b</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>16fae4ed47ba62108a4393c4116d4348</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=16fae4ed47ba62108a4393c4116d4348"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=a6da0e12-774b-400f-8bdf-3b772679db49</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>manager_userid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Manager Record</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</model>
+        <model_id>dafae4ed47ba62108a4393c4116d432b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_dafae4ed47ba62108a4393c4116d432b</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sys_user">sys_user</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>1efae4ed47ba62108a4393c4116d432c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1efae4ed47ba62108a4393c4116d432c"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=dafae4ed47ba62108a4393c4116d432b^sys_idNOT IN92fae4ed47ba62108a4393c4116d436a,56fae4ed47ba62108a4393c4116d436a,1afae4ed47ba62108a4393c4116d436a,dafae4ed47ba62108a4393c4116d436a,9efae4ed47ba62108a4393c4116d436a,52fae4ed47ba62108a4393c4116d436b,16fae4ed47ba62108a4393c4116d436b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment>トリガーの検索</comment>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>92fae4ed47ba62108a4393c4116d436a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>4171afd8-5dff-4497-942f-c0f57d917664</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYXW/iOhD9K1GeKTfhm75dFSGttHcrtb37sruynNgBa42d2k5bivjvdxwnIYIUiC6VWu2jZ8b2mZlzJoYfG58R/9on02CaTKfDyTgI+v0gGI36MQ6jqD+KoyDCA7/jC7yiEGlwxCksnzDP7PoFmSVHOE1RANsQoSuJFH3MqDYQRZhOOV5/L4Jn4PXuKm+8ZJwoKvzrH786fooVXGGo8q83e65zMXIcUQ6hDwXIPcxmnVZLlPuc7Wt9m/fNOaQiFkrQ8emLoYJQwJBgrmnHX2FBsJFqXVkUxeRW8J1hyYSBE30b/KLZK9w7CWxcQiGrmDpftURFoZw5mWGD743KYpOpIjReShZT7epBaIIzbm7qNhdwmxomhdvi0na7Jc9W4psrh18dUPYFLJkGEDS1iVrkRRrJ/VI+35Uo50zkNSmcXMaYVytsjGJRZiyejU85XcFBaAXMYGKBUiWfWL4ZsKy6Cw6LbsLlM1yq2UJ0cWyBd6GuuDsH+yw3f8eK2Sz+gWNgMwBiHBiCXAu1zFReyicU80znDoWFdmf5246v1/qGY613mUPJ0WNmcbs6FBkjVzS7JVYsNX/DEU+0SG7bKWUyPErB6Y5ysRSEWRS6phVAgxj5mcFmstnoLLIF6ELZFguADl5GtttD1Zy7raWcTudSyummnkxTgoWwDmxfmw4ohBVeTFgDmDyfSFpw+cdTVnutuBKcEExIjpKM7PikpTLI1bKmmEMxtOb5GRBKnt9aZnrR+i1UBc0TRjlp+n7MrWPv+9H7M78fH5LkAIgg1z0mOBP5YwCAvhf7h0epF4V7PMvpVftaWBvW8aEGsGek99paCWfAKZVwD3d7Dw5PA8Ry3ueU2Z/1pbEQQP9iAuj3LiOATZVmVciGmpfvP9vNMv7VxuP9eKBgbUO4bRJYqzvDtnf2tocC7rdScJ1szjN7g3MXfii+ocjOe46AJWwt7kNOv+iZkQU1u9vLKCLNM+a/m/wF41DZqDy9d3h0hkd/90S1RydL0Ao6x1J4GysaAzk0woqiRGaCoOJVvCOS7WTClDZF8OGguaOgH+FJEKZnltTLo70quuWH+HQeZSm/JF6ZSHGb9iARL0/EqxJpl3aboTW44OP00kNrjhnPuwE/eNJaO6lSUr0xuE408ggjzpxqZ4IKLwrq/4+9Jgk0jr8TWD/Fr+fLj6aY4mjQw6NxPwyDIAzIOJiMx+FkFCUjPB4kO40ipEUM0xROToAqcDwqqVH2OTicP26kth00Z6AqKTiTwv6u7o2NZ2FBf70S1mngxUCJpOQUi72J8gDfib/mBf6Cr8MPN1U+xX9JGXvYr7QzNdb6vd4NGftXsMeMfrEUm9CgNwlJfDUZh+OrQUJGV1OCh1d4Gg3HfULjQXLJp8Cv/wAag0K5qBUAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>requestの初期化</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>56fae4ed47ba62108a4393c4116d436a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>659a9656-ab34-4ed8-b8c7-10ae4f4e5a4f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8hnQA4EKNxWRZVW6rYSXXHptpGJJ8WSYwd/UFjEf99J4qSorbrtqpdqc5sZz/i9l3nJ7YEITmYkBk6jaTROh9FwOKB0cBZHq/FwFQ34kAFEpEsUywFPGki14RhvmfRl4nCIo0nEMn7WG/Es68XxdNKbxoOsl9JsNOHTaDIex/1F1Xc8YicXtpBsvwwDMJOuheQGFJnd3nVJwQze5cCQ2eFZ6b1gJVuBxKOLBu1z9G5flDHXqc9BuUQ0ycvQOQ+Vzvc5VrCphBPRLoGdA8UBgWRMWuiSnCnOnDZ7MnPGY8IA49dK7tsTa6FcTTRnOyt+480xLc9lgMzSIEIbJkGgOp3NmWM3ODl13rR6aZGCrTXhkDEv3flprj5wXTihVd3i2Eo23Vr6XF3VipB2wMn78BZBQFHyLJHXtLKbtX5cNCAvhKokCRSlTplsI+acESvvSjgHAhIqjXNWFEI9JIXRW1E1I5S8/yAx6GdSP+KdVjyoPktL3H1UlfUvMD+v0ktmREniB47B5mOX2L09l8zaJyqoYbLxJZKaWKCQVCpUEiTVJpTNqRGF+4ZXbSEAP3aDHVajtzYsnT4t1MnMJ0vsEreWCcJMKKVjZJXrxMDGg3Uv13+O1c6irX7MCu8A2ljhZ7UArwMPbniRuzzt7VzVheCF0ad54ewreSHQ+PJm+JsF6ODNj+zJJlVbb0/W3ydCbbwwe1x6W2hl4ZendMjvESuyZbIOlXad4ArgL33xj1M+5p93sGz8cyFAcvsK7cY8kCN8B0ktwzMDhWJnGYrtD+XTXBSNafV8IS/9N/+Vuz/WisIjaAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment>requestに紐づく、ステータスが完了していないタスクを検索</comment>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>1afae4ed47ba62108a4393c4116d436a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>d85c87a9-9838-4369-940e-23c0e8e19551</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX2WrjMBT9leBnJ9iJs7RvQ0NhoAu0pS+djpAlORFVbI8kZ2nIv8+1JTsmcTsJJNAyj7qbzr06R5Zf1g6nzqUzigLPw35/NPS8Xs/zBoMewX4Y9gYk9MIgdFwnxjMGkRqHgsFyjkWWr5dITwXCaYo8SEOUzRKksXqDEMpVKvDq2UaOwdV6Mi4y5YJKFjuXL6+uk2IJxTWTzuV6x3UoOoFDJiD0ycLbQatXabVEhc/YbupprTvjSCTNoXiuw5aaxZQBhggLxVxnhmOKdSJXlUUyTO9jsTVMeayhopMHLxV/h31HXh4XMeiKMOOrlshOyZijMdb4UcuM6EzaUDJNOGHKzIOyCGdCX9VtJuA+1TyJTYpp22QnIpvFd2YcTlWgPBSwZApAsDRvNEdu24gep8nioUR5zeNiJtYpEoJFtcJaSx5mOsezdphgMyiEZsAJHk9QKpM5L5IBy6wzEbDoRCJZwKaKT+IOJjnwDswVd67BPi7Mz1jyvItbKAPJAIgLYAgyR6iSTBajnCMiMlU4JI6VqeVsXEet1JXASm07h5GjP1mO28zBdozM0PIUInmqf0CJObPNbdyDBNL3tpQjSUx5jkLVVAIMh606AApx+iuDGnS9DvyhjyM6avdpFLWD4GLYvgi6UZt4UX9IL/zhYBB0HhgBPtrMzea30lgzU8Hf19jZ9jmlYItplYK9qo+raYRWunu2m6YCVrr+yaQLfXwn8cLmX0+7x6vRjOAfkiTDT0nW3/JJJVIjM8uaJvfVczTPD4BQ8vw+Z2YrXH2EytI84kzQpi/Ude7Y+UJ1/88v1JckOQCiyJwejwWPi+cGAD0X+73Pr9iLHZ4V9Npyv7BhRfY1gFs6ab0frYQD4JRKeIS9W08GTwPE8r4vKLN715dGK4DeyQTQ655GAOuqzWqQDTMvX5j5aZbx73k83o0HCtYS/E2TwI7a0z92z+5mX8C9oxRcJ5vxjD/g3Imfoh8o0j3nFTCFVLsfMvpFC04nTG93L6NoohdYvDX5LeNQeVBFe2d41gafynbgbyUKSkGSKTi8+rvWh+fR/h3iu8Z83BVyAJZyHLd42XqowDQitNcIKJ1NirOp3yM/K6sleXDCB+OX/ZKWh9WowfLMvsXf4OmE8PoXYzfmHgIRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment>requestに紐づく、ステータスが完了していないタスクを検索</comment>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>92a78205-428b-42d8-8966-66dfb83353be</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>dafae4ed47ba62108a4393c4116d436a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>18a87d1d-5a26-49f5-91c0-260b7911c06b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX226jMBD9lSzPJIJAbn1bNaq0Ui9SW/Vlt2sZbBKrDrC2yaVR/n3HGAhKaDeRqNRqHz0X+8zMOcb83FqMWBfWOPIdB7uD8chxPM9xhkMvxG4QeMMwcAI/sGwrxgsKkQoHnMJyiXmm12uk5hzhNEUOpCFCFwlSWL5ACGEy5XjzVEROwdV5NK5wzjgRNLYufj7bVooFbK6osC62B65T0XEcUA6hjwW8A7Rqk1ZLlPuM7bqe1rk1jkQQDcWxLbpWNCYUMESYS2pbCxwTrBKxqSyCYnIX871hzmIFO1o6eC3ZK5w7dnRcRKGqkBpftURFl4w5mmKFH5TIQpWJIjScJyyk0vSD0AhnXF3WbSbgLlUsiU2KKdtkJzxbxLemHVa1QTkUsGQSQNBUF6qRF2VED/NkdV+ivGJx3pPCyZMQ82qFlRIsyJTGs7UopwvYCC2AEyyeoVQkS5YnA5ZFb8Zh0Yt4soJDJZvFPRxq4D3oK+5dgX2am5+wYLqKG9gGkgEQ48AQZEYok0zkrVyikGcydwgcS7OXtbMtuZGXHEu5rxxajv5kGrfpQ1ExMk3TKaFgqfoOWyxpUdzOPkkgA2dPuTCJCdMoZE0lwHA46lcGyWS79d2RiyMy7g5IFHV9fzLqTvx+1A2daDAiE3c0HPq9exoCEXe731JhRb+ZXO9YVm1u3aYs856UsrysN6WpUYVAj2zXTRsUAnVbEyjU8ZUkCod/PoWerznTgn8ILxy9S7LBnk8yEQqZXtaUdyyYs3l+AoSS53eamZ1g8xaqguYRo5w0fYeutOPgO9T/P79Dn5LkAIggMz0WcxbnjwoA+lHsd96/YicHPMvpted+bsMyPNYA7qik83q2Ek6AUyrhAc7uPBo8DRDL+z6nzOFdXxoLAXitCcDrtyOAbVVm1ciGnpfvSD3NMv5Vx+PDeKBgLcHdNQnsrDPdc8/s744F7J2l4DrZjGf6BudafnC+oUj7I6+AOaQW5yGjX7RiZEbV/vQyiiRqhflLk79gHCoHlZf3AY9X/13ZDt29REEpSFAJw6u/Xl14Hh3fIa5tzOddISdgKdtxg9ed+wpMI8LiGgGl01k+m/o98qOyFiT3W3wwftovaTmsRg2WM/sS/3ztCeH5L5eiEKjoEAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment>問い合わせ回答が入力されるのを待機</comment>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <generation_source/>
+        <order>17</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>9efae4ed47ba62108a4393c4116d436a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>a396b086-2039-4ae6-a4fd-e59c3fa80758</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2Xa2/iOBSG/8oonzEbJ07i9NsIqLZSp10BO6vVaBQ5vhRLJqG5dMpW/Pd1EkMCoUy7QytV2m/4+JL3vD4PJ/n2ZElmXVgopBwTBHEAHduGtu+7lMA4dn0a2zFH1sBKyJLrlRmnacb0+IGosgo8PSEYQCIYBh4TAiAUBiBEjgDUFl7AQhj4PhpO632bjd7JZL5SZP3VHKAjdCEVy3hiXXz7PrBWJNPPKnhmXTwdTL1UrCIxV3rpdKv2UH2xXlVjltJyyZMiktvgtdk5NjOfrsZ6Rm+q5MCBxR8LnjCudQiicj6wliRhpEiztXVRZKUOZJyw20StdysWMimaPJfkMZf/6Ae7TrVOcJ0YNR7shpHxpwmLMSnITJ9MizLb2ZVKyvPGEsYFKVUx6saaBberQqZJs6UgsdruTlW5TG4aQ6zdAZ3rKHMtgq+qPCvlTVpitkh/TLciL2VSO2JSVCklajciRZHJuCwqOU9WKefHzG7Cx+0WUunrj2rRUZ6WWW3SdDK6nY6jvz7PR79PptF0MptPr0bzSbWDK14fvSSrlUzuolWWPshaoc53ObxTejAUKv2hE8vlXTIktDJnqK+ODC91fFyHv5JMVg/9oo/RmyuVfybyvuRXdeEJAV3o+wBC2wUIxj4IMfeAzT2CPAf5nu9Ym4GVr/ORInneeqwvN7ovK4sax423UX09TZp1hVabaSZXxWct74HvHG2ClZumgvWvIws3m81gS7R3EhLSMtF5fEv1Y1QsVKRdiGzb9rVpyzTKuDYiL/oEj/Xsp+lu9pU0/1zoluZ5XcTHhRuge7Hr7t5PN82Ewdk5jbOJtDw3IBzBGdsfCGeT1q/zvOf1Ps57bss8amrViK5PfS9mHYhDjGIXuDHyAAp1h8I2RgBxYlPPYQGC9D8w+wypLX6ne5Roq5imCZNVXnkHvzKSyX0ps7WGLl/pOX41u7mdT778Mf+7z99PVp+1u4oOj6Ou9GPpGCh7setjBxgo3XP1WKT/uT4Qlufqsntm71O5Z/e70McZ9mPPxoALjAFyAwxC6DjA9wmDEFEm7DfpmDsObXaqmkXnxbaQS56WRSQUueuQaPdx2/5/vY6rFyjZcjVJ6r9Po+hZiYauOE0VJ8lhv9Pl9NulUWrQQq/sd6fY+kBkna3htU4fdLuu1+/CFaUE6/ZFQOhSDpAfU4AFFcDlsSdcL8ZxYL9BV6OnazjslyorM1LfYkvUGb4AX6Bjy9K4FfC8NENSfTeH8ev+QQYn73+cfgmnnt0Hn4TtxFsxtdD7xmSdV1WhGe5TxiEJvLj6yiMAOSEEJEQOCH0ecCSw75LwDSjD8GR1i34p53TBWan4eSl7gY4tZbNWwPPSDGVtoe8DNu3EDWH+2QjDvZdBuky64o7x1snqQ3InZpxkdHEpuaru03ypPUNj91r2QexezPt0N8eBLuMUQKZfHZHjOwC7KABBiGMb6dKLXX5G7r7/CzmLBPIGFQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>アサイン先をマネージャーに変更</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <generation_source/>
+        <order>18</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>52fae4ed47ba62108a4393c4116d436b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>2ea74923-f81e-4430-92dd-936ea4d7089b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPEDkQoPA2FVWa1LUSnXjpOsuJb8CS81HbaWER/303iRMQrbpW4gWNN98vn3NyD34siRRkTgIQ1J/5k2jkj0ZDSodXgR9ORqE/FCMO4JM+SXkCWKkhyrTA8wtXRRUoy8Cf+jwWV4OxiONBEMymg1kwjAcRjcdTMfOnk0ngLeu+/R47hTS54ruVG4CRaCOV0JCS+eNTn+Rc410WNJmXJ6nPglU8BIWlyxbtKXq7y6uzyKIigdQy2QZvXefCZXrfF5jBpgqOT/sEthZSAQgk5spAnyQ8FdxmekfmVhcY0MDFfap2XcVGprYhmvCtkX/w5oBWdTEgs8iJ0B2ZE6gJxwtu+QNOjmyhO70yGYFpNBEQ80LZ6+NYU3CfW5mlTYvloWq7M1Uk6V2jCOkGHH2PwiAIyCueFfKGVvywyV6XLcgbmdaSOIoqi7jqTtxaLcPCVnBKAgpqjROe5zJds1xnL7JuRiiJt1Z48GKVveKdRq5Tj0cVbg9V5d4Nxhd1eMW1rEj8wDHYvO8TszPXihtzoIIasueiQtIQcxRYrUItAas3oWqOtMztN7zqBRzwfd/ZIRx/tGHR7LBQRzMPltgyu1EMYTJK6QRZJRnT8FyAsW/Xf4HZ3rLLfs0KnwDaWuFnvQDvA3dueBO7Pe7t3TUJ54Xx2bxwdUlecDQu3gz/sgAdfvgne7RJ9dabo/VHEIgQBLPZr4LSkShLU4QVJw/3g69BMxRVS3wNfiN8FICrptCZBMRbm5xn6Nfc9QkNWnfdSFDCvCNKay1IkI0F1oh0Yi+X7K1csntuzuYxf0Lr3wU57b95dZ7+Aq7mjj+GCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment>承認処理の実施を待機</comment>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <generation_source/>
+        <order>19</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>16fae4ed47ba62108a4393c4116d436b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>e2286518-b739-4e24-b22d-782c3762d8c9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227jNhCGXyXVtemSEiVRuVvYCRog3QBOur3YLgSKh5gALXl1yMYN/O6lJNqSLcdNuk6AAL0zhwf983M+j/T1yVHcOXdwxAShGJEQuRAiGAQeoyhJvIAlMBHYGTkpXQizMhcsy7kZP1Bd1YGnJ4xCRCUnwOdSAoyjEETYlYBB6Yc8QmEQ4PGs2bdem51cFUtNV1/sASbC5krzXKTO+ddvI2dJc/OsUuTO+dPe1EvFapoIbZbONmr31ZerZT3mGasWIi1jtQle251TO3N2NTUzZlMtB40c8ViKlAujQ1JdiJGzoCmnZZavnPMyr0wgF5TfpHq1XTFXadnmuaCPhfrbPNhz63VSmMSY9WA7jK0/bVhOaUlvzcmsrPKtXZliomgt4ULSSpeTfqxdcLMsVZa2W0qa6M3uTFeL9HNriLM9oHcdVWFEiGWdZ628TUvezrMfs43IS5U2jtgUdcao3o5oWeYqqcpazpNTqbtDZrfhw3ZLpc31x43ouMiqvDFpdjG5mU3jPz/dTX67mMWzi9u72dXk7qLeIbRojl7Q5VKl9/Eyzx5Uo9DkuxjfazMYS539MIkV6j4dU1abMzZXR8eXJj5twl9oruqH/m6OMZtrlX+k6nslrprCkxJ5KAgAQtADGCUBiIjwARQ+xb6LAz9wnfXIKVbFRNOi6Dw2lxt/r2qLWsett3FzPW2aTYXWm1muluUnI+9BbB1tg7WbtoLNrwML1+v1aEO0fxQS2jHRe3xH9WNcznVsXIghhIExbZHFuTBGFOWQ4KmZPZttZ19J878L3dB81xTxYeEW6EHsur/37HM7YXF2j+NsIx3PLQgHcCbwA+Fs0/p5nne83sV5x21VxG2tWtHNqe/FrItIRHDiAS/BPsCR6VAEEgywoJD5Lg8xYv+B2WdI7fA73qNkV8UsS7mq8yp6+JlUjBlU//JXBaHHLXmCD9k7svKkXVX2OJz0JR9Kw8I4iF0fOsDC6J2qt2Lzj/WBcDxVd90xe5fGHbvfhTrBSZD4kAAhCQHYCwmIkOuCIKAcIcy4hG/SKbf8QX6smmXvhbZUC5FVZSw1ve8RCIeobf63XsfVC5RsuLpIm79Nq+hZiZauJMu0oOl+nzPl9OulVWrRwq/sc8fY+kBknazRdU7vdbm+1+/CFWOUmLZFQeQxAXCQMEAkk8ATiS89PyFJCN+gm7HjNRwNS5VXOW1usSPqBF9+L9CxYWnaCXhemiWpuZv9+PXwIIuT/z9OP4XTwO69T8Fu4q2Ympt9U7oq6qowDA8pE4iGflJ/3VGA3QgBGmEXRIEIBZYk8Gj0BpQRdLS65bCUCzYXvNLitJS9QMeGsttOwPPSLGVdoe8CNuvFLWHByQgjg5dBtkj74g7x1svqQ3InbwXN2fxSCV3fp/1Ce4bG/rXsgti/mPfpbq6LPC4YQNy8OmI3cAHxcAjCiCQQm9JLPHFC7r79A2KJWGr+FAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=dafae4ed47ba62108a4393c4116d432b^sys_idNOT IN9efae4ed47ba62108a4393c4116d4364,d6fae4ed47ba62108a4393c4116d4365,12fae4ed47ba62108a4393c4116d4366,5afae4ed47ba62108a4393c4116d4366,92fae4ed47ba62108a4393c4116d4367,dafae4ed47ba62108a4393c4116d4367,16fae4ed47ba62108a4393c4116d4368,5efae4ed47ba62108a4393c4116d4368,96fae4ed47ba62108a4393c4116d4369,defae4ed47ba62108a4393c4116d4369"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">485a970147fa22108a4393c4116d437a</block>
+        <comment>タスク作成フラグの初期化</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned>task_create</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>9efae4ed47ba62108a4393c4116d4364</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>37f1fd4c-74ba-483e-890c-ea1467aef05e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS28aMRD+Lz4D3YUNr1sUhBSpbaSG5lJFq1l7Fqx47Y0fEIr477WxgYhw7JGb/c3rm2888o4oZ1tnzULdG8OXkkz/vHYIlwHz5x3hjEwJ6RAJDfqTBfNWUo1g0YNrEC6gmT8zbloB25cE1SBMcKErLpjGlLgF7fNY1GS6uzAdCuX1ZIy0z4pRBcN+no2hGEwGtMjzISsGw7FPKKBC8YXJVXp22wawUkogyAR8T/EL7fDbPLFUmgVOWYfgh0XJ0JM5dNAhDUgGVuntCfHp2ZMUZ2DFpY0qNfBh+F9ftMiCX42+PYrRdrqWSaoI1zOw8Gy1o9bp5EpXilM0URiGNThhHz5j0eGptVzJGGKhEsdoJVwjf0ZFyCnB5WQSPLs+N2c8T2yDFqG51Gn9vFKbX8dG5lweZEtGoSiI0w2s1bxyNlDeEccXl8OI0NVxoMDGly0baFsul2Wr1ZofSvnmmt5S+EuvFmrjKYZX2wMalOj5QUFv7vHZAX4BzYMsP3waHxxK/pb83eFjeGuUZtkEMe/W1YR2iwGruwDDURfzEfQnd3hHK0r2HWK25kGAMWdB/STLdxd6jfImlco4ixBCNW/tvSe1xiTI/jWsS+Rz26zbZt02639uFkPKjee5CKQej79XMGz9++X0M7RR+i10eMb2/wD/NxVYBwcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">77935f8947ba22108a4393c4116d43a5</block>
+        <comment>タスク作成されるまでループ</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>d6fae4ed47ba62108a4393c4116d4365</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vz2sTQRT+V2TOy7LJmqb0VlIKQrVgSy9alsnsbDJ0dmedmU0alxyyuWjrQQXxUvDgSXrQq6D4x4zUf8M3+yMJtsUWezSnzPfmvfd937zH5khkOs202hebSrFBgjaeHDqIJRaD/zlKcEzRBiIiCZlmIglKwEEjzDMbMMUPU3w1xeef388uXrw283dm/skUX8zs1a/zUzP7aGYfTPHSzM/N/JuZvzfF24uTMzN7Y4pTKBMylXI8ObibamTIeChprSLFErhqKtFG/keIhdCsH+I26Xv3u77nt3zPW2u1SbvrR/Bbw92OBwU57lMOV3uN/Hs7JeJc64uepBZXWrJkUJ936ip7DShkaFm1PM9B9FjTJKRAKMJcUQfFOAmxFnKyQCTF4W7Cl8CQJRrqIXv5WLHn0LHd6diLEQWNhFbBxTGoba7gaAtrDFwyojNZXyVDwQhVlTshjXDGdW8Vqy7splZrlaJxnzfZgmdx8qiyBC0KNK8KSKaABE2tUku91hHtDcX4ccNymyWlLXWQC4L54oQ1mNfPtOWTI8ppDIWCGKcpWBqkUoxYmQxcYnfA4eBGXIyhqR1rFxNL3AVjsbsN+FYJH2DJrIqHUAaSpw5SE9XjWKmlFjAxeJZZJpWyWkNQ2WBTiGSp3oQGI1rTnTqXF2dlZ/K8pDaqu7saq6OAwCtrOp0+zTzPD+F16OX1uHni7TYh7Lb89ei6TVgnV23CFTtwy/Fv/238rZYbTr9na/0f/38afxgGFVTTXGsrm9/hWhzaHah6LrwmTAG1fYs9aD47NjCB6WJkFRoLeWRFLbHpb2Vxny7ABgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">33935f8947ba22108a4393c4116d43a6</block>
+        <comment>5分待機</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>12fae4ed47ba62108a4393c4116d4366</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>4e658306-d322-426e-93fa-c93faaff3e80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZXW/bOgz9K4afs1zLTpwmb0O7AgP2cdEGfRkGQ5bpRJhie7LcLrfof7+ULX8kcbJmS4cMKFCgNalQh+Q5tJQ+2mmhskLl8/RtnvNFYs++fB3YPNE2/PvRTugK7JkdFZIqniaBWmdgD+x7Kgpthx+Z4IyroF6AvojnmaDrO7PknVlidZawJReRBLNdRiXuokDas8ctF48wwmg68cYXZDTxHI94jhP6BHx/NPHD2KeTizEGFDQEgUuvzB7WvMK5B375a4Z7pZzVzx9MiMvamMpIQyKOM8A8FSQRIJqYihwG9oomEVWpXDcWCTT6nIjWsOSJwni2Xvwj5//hjiNHr4sB82NQ+ZrHwNStMsdXVNFbJQumCmmWVnCrvtQJ91X3UHNMUs7ToI1xAwLd99AXQxpfTwzSjfEvSAaJooveKFnj7YnjPmGjI4hpIdTl6VIkJ0jRPVGKnk6xat/nrHTNbE/zjoaibm4qilXyqeKr3RTk7pDQqiVXP9dbkSMqyDSFNScNQePbZfpwU/PvmiclVuMUKaOieaJKSR4WSrfm0QYBKwwUrGiW8WQRZDK95+WHMY3VcCHwYRiL9AE31VNlSJkGMkTF0OE12q9K8x2VXBfgI4bBDz8N7HydXwqa520ZUB7B90IjqYpicgjKEpYfYZJn6i3THTRwddOM8DtdUXwFMihHW4BAQD93+rc7uI6eU2FMIp/4JJx4votzyhsxn4E/BSCETl2nM6c6XCpxWSUuS+OyDLBnZ2CGWVn10h50HPVUw3EC/8wr+wsMtjLWKSZb3yjY1c5R0vlb+I8syoOKzia3cvMX0UVFpZZbpxXCheN5njNlY2/SCCGKAOJ4EhIXSK8QWsr3gDMcR+LBoixVl9vvG+srs1+ZXZKn5wVNphPnjUPwx3KcmUNmjrNLdWJ95AkW42jKQ0xGY7bvjBpCzxl1m/AdzJsjfdP+YTdMfVo5w5PqK+v/IOt3TrJBikB08zs6oLEqwW0xvzYfR/uI0RFxxnto7/od2s/Lc47cPohbHYjPT+aYC5x3hrJobxV13bfb03dRCyFOZfdd3RiaO8/hq9RPNiNHbeb+9qWmoWLvRab2bokdS3qOWq8RsnVw6GLZWWY43BLx+MGw+b3GL0+Jl7kOkdgdR3tnw8Q7MBt2r0HPgP6r96DRGc6HP/La/E0l9b/dBq8Kw7IsISrEifUUh+MxHjL36Ml3N4+YWHlLLcGKU4El1U8dVPvQmoK1DN4Uz03HbsQzPqF4PHdTPGyVdMH1Cem2dZ+BoI4/h8a3QCVbXnMQusVlX/62b9u+apZXsZtKM54jhLm2va//maAda8yQs67pIZXfNPjW9vQ/MmDgXJYYAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">445a970147fa22108a4393c4116d437c</block>
+        <comment>完了していないタスクが0件ではない場合</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>b20232a2-ea29-46bc-973b-3fe16ca4c0ad</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>5afae4ed47ba62108a4393c4116d4366</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>dd2ce80b-63ca-40fc-b4d0-c4e671b481cf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V0W6bMBT9lc3PBBkIWZK3KlWlSd0qrVVf1gpdbNNYMzbDJmmG8u+7BkKiNdPWbY97s499r8853CNaYhpXNc7emQtr5ZMmy8+PAZHaY7huiYZSkCVhRnPppNFZBwRkA6rxB7jk0lYKdvdHhK2l4rUYulVQY40TNVm2PxxJjgUFhSJasIgl8SyJKY3n0yifJXkU8wQEJNhQQS4UXl0daLy57pDgp/zcrvK4dbXUT8P+euhyewBNzT2riAZEPDuhuUA+BSgrAlKC5uBMvRuRWgC/0eoIrKV2veASnq38hg/GaeovFgIlssGNcZsNTvVwcQkOkErDXFOPxhnJhO3N4aKARrnVKdZfuKm81L7EQa4O1UY1pf7YO0LGBicfprFIQlReqac+6Chu12b76cDySurOleFQGQZq3IFD7/LGeT4tEUqU2CgroarQ0ayqzUZ2xcilDJ8UbsJCmS0+6qcrBOaJh2gshFeIX3bwPdTSq/iAbbC4p5mDlSzrJhHboU2C7ANid3alwNqjSHQ3+9p4ir3kQVzW++NLWC0rd4Evb8SgYx+8HOyTmW5bPk/Z/B0sJot5Mp9MkxmuplRM4oRRMRfRIk2jcGUa7fb7tw8NpQmnL5Pwx31el58FpEUa0fR8fqazc/k5k5xXhib+RWj8F/vNzFBK/4fmr0MjbdaP+qCte/wfZubRB6R/c/SaSYvU7jz2/vDP8Ac7HC7JTqGtqb94UUds/x0sRjnJfQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c85a970147fa22108a4393c4116d4395</block>
+        <comment>タスク作成フラグを立てる</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned>task_create</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>dd2ce80b-63ca-40fc-b4d0-c4e671b481cf</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>92fae4ed47ba62108a4393c4116d4367</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>56e8f7dc-bc49-4f23-8bc0-dcb579a719e2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS28aMRD+Lz4DZWHD6xYFIUVqG6mhuVTRataeBStee+MHhCL+e8esgTTNsUdu9jevb77xyHtmgm+Cd0tz65xcaTb79dxhUkeMznsmBZsx1mEaaqSTB/dScIvgkcANqBDRjM5CukbB7ilB3obowddSCYspbwOW0ni0bLb/YDrWyarpBPlA5OMSRoOsP4F8OB3yPMtGIh+OJpRQQYnqHyKfsvO7JoKlMQpBJ+Bril8Svy8LUC56Gisip36H4ZtHLZDIVNHWYTVoAd7Y3Rmh9OJBqwuwltq3ItXw5uRvKpr3o1+F1B7H1na+FkmpFq7m4OGR1OI+2OTK10ZydK0wAisIyt+9x1qHh8ZLo9sQD6U6RRsVav29VYSdE5wGU6WeEzz/e2wna3DEE5uoRWwudVo9rs32x6mRhdRH2ZJRGQ7qfAPvrSyDj5T3LMjlx2G00KfjQIU1lS1qaBqpV0VjzUYeS1FzdW+l6NKrlNkSxfhoe8CjEj0aFPQWhM+P8BNYGWX5RmkoOJb8qeVrwPv41jjv96eIWbcqp7ybD0XVBRiNu5iNYTC9wRtecnboMLdzdwqcuwhKkyxeQ+y1lTepVLSziCHcysbfEqkNJkEOz3FbWj7Xxbou1nWx/uNiCeTSEc9lJHV/+ruiYUfvV/L30NbYl9jhBTv8AY95vyoFBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c05a970147fa22108a4393c4116d4396</block>
+        <comment>タスク完了フラグの初期化</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned>task_complete</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>dafae4ed47ba62108a4393c4116d4367</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>c345c0be-2828-47a0-b304-930cb0424376</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS28aMRD+Lz4DXWDD6xYFIUVqG6mhuVTRataeBSte2/EDskX899qsgQiRW4/c7G9e33zjkXdEeae9s0t1by1fSTL789ohXEYsnHeEMzIjpEMk1BhODuxbQVWtBToM8AaEj3gWzoxbLaB5SVAFwkYXuuaCGUypNZiQyaEhs92F6VCKDacTpAOWj0sYDfrZBPLhdEjzfn/E8uFoFBIKKFFc4fIFRdfoCJdKCQSZgO8px9J4/LZITJVhkVfWIfjhUDIMhA5ddEgNkoFTpjkhBoE9SXEG1ly6VqsaPiz/G4rmWfSrMLRIsbWdrkWSq4WrOTh4dsZT501ypWvFKdpWHIYVeOEePmOtw5N2XMk2xEEpjtFK+Fr+bDUhpwSX00nw/PrsvA08UUctYnOp0+p5rba/jo0suDzIloxCURCnGzhneOldpLwjni8vh9FCV8eBAutQtqhBay5XhTZqww+lQnN1byXCpVcJtQ0U49vtAY1K9MKgoLcI+PwAv4DhUZYfIU0IjiV/S/7u8TG+tzGb4t2krLoTxrJu3h+U3enwLu+OgbIBZshYPiH7DrGNfRBg7VnQMMni3cdeW3mTSkU7ixhCDdfuPpDaYBJk/xpXpuVz26/bft326//vF0PKbeC5jKQejz9ZNDThBXP6Gdoq8xY7PGP7f9MBZ1QTBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c85a970147fa22108a4393c4116d4396</block>
+        <comment>タスク完了されるまでループ</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>16fae4ed47ba62108a4393c4116d4368</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>92a78205-428b-42d8-8966-66dfb83353be</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTWsTQRj+KzLnZdlkTVN6KykFoVqwpRcty2RmNhk6u7PuzCaNSw7ZgKDtRUG8CB48SUG9KoI/Zvz4G76zH0mwLRrs0T3tPDPv+z7Ps/OwOZKZTjKtDuW2UnwQo60Hxw7iscXgPUcxjhjaQkTGlGsu46AEHDTCIrMbpvhqik+m+PD9/fm3z0/M/KWZvzPFRzM7/3lxZmZvzeyNKZ6a+YWZfzHzV6Z48ePZazN7boozaEO5SgSeHN1MNzLkgqasVpHgFLhqlqKt/LctTmFYn+I26Xu3u77nt3zP22i1Sbvrh/Bs4G7Hg4YC95mAo71G/q29EnGu9UVPEosrnfJ4UK/36i4HDShTalm1PM9B7FSzmDIgFGKhmIMiHFOsZTpZICnDdD8WS2DIYw39kD18qvhjmNjudOzBkIFGwqrNxTKoba7gcAdrDFwyorO0PkqGkhOmKncoC3EmdG8Vqw7sJ1ZrVaJxXzTVUmRRfK+yBC0aNF8VkEwBCZZYpZZ6rSM8GMrx/YblLo9LW+pNIQkWixXWYF4/05ZPjphgETQKIpwkYGmQpHLEy2LgErkDAQs3FHIMQ+21djGxxF0wFru7gO+U8BFOuVVxF9pA8dRBaqJ6Aiu11AImBo8yy6RSVmsIKhtsCUl5ordhwIjVdKfO5eCsZCbPS2qjerqrsToJgHci4LZOpw8zz/MpfB92OSDrlK6XBtpt+ZvhdWnYJFel4YocrBmB9p8iYLX8ZQI82+t/BP4pAnAZVFDd6FpbOfwGo3Fsc1DNXHhNuAJqhxa70/x67MYEbhcnq9BYpidW1BKb/gI0aZPVxAYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">c05a970147fa22108a4393c4116d4397</block>
+        <comment>5分待機</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id>92a78205-428b-42d8-8966-66dfb83353be</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>5efae4ed47ba62108a4393c4116d4368</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>70d04b8b-e568-41f8-b80d-6d948586bee0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZXW/bOgz9K4afs1zLTpwmb0O7AgP2cdEGfRkGQ5bpRJhie7LcLrfof7+ULX8kcbJmS4cMKFCgNalQh+Q5tJQ+2mmhskLl8/RtnvNFYs++fB3YPNE2/PvRTugK7JkdFZIqniaBWmdgD+x7Kgpthx+Z4IyroF6AvojnmaDrO7PknVlidZawJReRBLNdRiXuokDas8ctF48wwmg68cYXZDTxHI94jhP6BHx/NPHD2KeTizEGFDQEgUuvzB7WvMK5B375a4Z7pZzVzx9MiMvamMpIQyKOM8A8FSQRIJqYihwG9oomEVWpXDcWCTT6nIjWsOSJwni2Xvwj5//hjiNHr4sB82NQ+ZrHwNStMsdXVNFbJQumCmmWVnCrvtQJ91X3UHNMUs7ToI1xAwLd99AXQxpfTwzSjfEvSAaJooveKFnj7YnjPmGjI4hpIdTl6VIkJ0jRPVGKnk6xat/nrHTNbE/zjoaibm4qilXyqeKr3RTk7pDQqiVXP9dbkSMqyDSFNScNQePbZfpwU/PvmiclVuMUKaOieaJKSR4WSrfm0QYBKwwUrGiW8WQRZDK95+WHMY3VcCHwYRiL9AE31VNlSJkGMkTF0OE12q9K8x2VXBfgI4bBDz8N7HydXwqa520ZUB7B90IjqYpicgjKEpYfYZJn6i3THTRwddOM8DtdUXwFMihHW4BAQD93+rc7uI6eU2FMIp/4JJx4votzyhsxn4E/BSCETl2nM6c6XCpxWSUuS+OyDLBnZ2CGWVn10h50HPVUw3EC/8wr+wsMtjLWKSZb3yjY1c5R0vlb+I8syoOKzia3cvMX0UVFpZZbpxXCheN5njNlY2/SCCGKAOJ4EhIXSK8QWsr3gDMcR+LBoixVl9vvG+srs1+ZXZKn5wVNphPnjUPwx3KcmUNmjrNLdWJ95AkW42jKQ0xGY7bvjBpCzxl1m/AdzJsjfdP+YTdMfVo5w5PqK+v/IOt3TrJBikB08zs6oLEqwW0xvzYfR/uI0RFxxnto7/od2s/Lc47cPohbHYjPT+aYC5x3hrJobxV13bfb03dRCyFOZfdd3RiaO8/hq9RPNiNHbeb+9qWmoWLvRab2bokdS3qOWq8RsnVw6GLZWWY43BLx+MGw+b3GL0+Jl7kOkdgdR3tnw8Q7MBt2r0HPgP6r96DRGc6HP/La/E0l9b/dBq8Kw7IsISrEifUUh+MxHjL36Ml3N4+YWHlLLcGKU4El1U8dVPvQmoK1DN4Uz03HbsQzPqF4PHdTPGyVdMH1Cem2dZ+BoI4/h8a3QCVbXnMQusVlX/62b9u+apZXsZtKM54jhLm2va//maAda8yQs67pIZXfNPjW9vQ/MmDgXJYYAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8c5a970147fa22108a4393c4116d4397</block>
+        <comment>完了していないタスクが0件の場合</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <parent_ui_id>92a78205-428b-42d8-8966-66dfb83353be</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>96fae4ed47ba62108a4393c4116d4369</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>c7519caf-6def-4e7b-82e1-e098176b28e9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V0W6bMBT9lcnPBBkINMlblarSpG6V1qovW4UutmmsGZthkzSL8u+7BkKiNtPWbY97s499r8853CN2xLSubp29N5fWyidNFp8fAyK1x3C9IxoqQRaEGc2lk0bnHRCQNajWH+CSS1sr2D4cEbaSijdi6FZDgzVONGSxe3EkORaUFMpoziKWxFkSUxrPplGRJUUU8wQEJNhQQSEUXl0eaLy76ZDgp/zctva4dY3UT8P+ZuhydwBNwz2riAZEPDuhuUA+JSgrAlKB5uBMsx2RRgC/1eoIrKR2veAKnq38jg/GaeovlgIlssGNcZsPTvVweQUOkErLXNuMxhnJhO3N4aKEVrnlKdZfuK291L7EQaEO1Ua1lf7YO0LGBicfprVIQtReqac+6CjvVmbz6cDyWurOleFQGQZq3IFD74rWeT47IpSosFFeQV2jo3ndmLXsipFLFT4p3ISlMht81E9XCMwTD9FYCK8Rv+rgB2ikV/EB22BxT7MAK1neTSK2Q5sE2QfEbu1SgbVHkehu/q31FHvJg7i898eXsEbW7hJfXotBxz54PdgnM73bRTOYXfCIT1KIs8l0XqaTecToJM5ocTGPcJkV4dK02u33X1pKE05fB+FP27wtPXNIyzSi6fn0TLNz6TmTmzdGJv5FZPz3+s3EUEr/R+avIyNt3g/6oK17/B8m5tHHo39z9JpJi9TuPfb+8MfwB1scLslOoY1pvnpRR2z/AxQpLVN7BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">845a970147fa22108a4393c4116d4398</block>
+        <comment>タスク完了フラグを立てる</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</flow>
+        <flow_variables_assigned>task_complete</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>15</order>
+        <outputs_assigned/>
+        <parent_ui_id>c7519caf-6def-4e7b-82e1-e098176b28e9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>defae4ed47ba62108a4393c4116d4369</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <ui_id>73841052-b3ab-4bd1-a15d-2796abb0c516</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS28aMRD+Lz4D5bHhdYuCkCK1jdTQXKpoNWvPghWvvfEDQhH/vWPWC2mU3nrkZn/z+uYbj3xgJvg6eLcyt87JtWbzX88dJnXE6HxgUrA5Yx2moUI6eXAvOTdVrdAjwVtQIeIDOgvpagX7pwR5G6IH30glLKbMNVhK5NGy+eGD6VRJjGZT5EORTQoYDwf9KWSj2Yhng8FYZKPxmBIqKFB9QuUfDP2+jnBhjELQCfiacqyI45clKBc9jRWRV7/D8M2jFkiEymjrsAq0AG/s/oxYBPGg1QXYSO0bqSp4c/I3Fc360a9EapFjYztf86RWA5cL8PBIinEfbHLlGyM5ukYcgSUE5e/eY43DQ+2l0U2Ih0K10UaFSn9vNGHnBO1wytRzghd/j661Bkc8sY5axOZSp+Xjxux+tI0spT7JlozKcFDnG3hvZRF8pHxgQa4+DqOBPh0HKqyobF5BXUu9zmtrtvJUipqremtFl16pzI4oxqfbAx6V6NGgoLckfHGCn8DKKMs3SkPBseRPLV8D3sf3NhEzvJkWZXcqRL+bDYZFdza6yboT4GKIfRQim7Jjh7m9u1Pg3EVQmmT+GmKvjbxJpbyZRQzhVtb+lkhtMQlyfI4b0/C5rtd1va7r9d/XSyCXjniuIqn79h+Lhj29YMnfQztjX2KHF+z4Bz5eD1wRBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=dafae4ed47ba62108a4393c4116d432b^sys_idNOT INd2fae4ed47ba62108a4393c4116d4360,dafae4ed47ba62108a4393c4116d4361"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=cc009ee1-fb9c-43df-aa67-e17a295e5cbc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_create</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>task_create</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</model>
+        <model_id>dafae4ed47ba62108a4393c4116d432b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_dafae4ed47ba62108a4393c4116d432b</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>d2fae4ed47ba62108a4393c4116d4360</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=7d9e58bf-8dd0-412b-9354-7acd2e0edd48</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_complete</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>task_complete</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Inquiry Task">dafae4ed47ba62108a4393c4116d432b</model>
+        <model_id>dafae4ed47ba62108a4393c4116d432b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_dafae4ed47ba62108a4393c4116d432b</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>dafae4ed47ba62108a4393c4116d4361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>trigger_sysid</element>
+        <help/>
+        <hint/>
+        <label>Trigger Sysid</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_dafae4ed47ba62108a4393c4116d432b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>5afae4ed47ba62108a4393c4116d434a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="app 0008" source="x_thl_app_0008">137fe56f47e662508a4393c4116d4336</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>manager_userid</element>
+        <help/>
+        <hint/>
+        <label>Manager Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_dafae4ed47ba62108a4393c4116d432b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:18</sys_created_on>
+        <sys_id>9efae4ed47ba62108a4393c4116d4345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="app 0008" source="x_thl_app_0008">137fe56f47e662508a4393c4116d4336</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0008">137fe56f47e662508a4393c4116d4336</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_dafae4ed47ba62108a4393c4116d432b"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>db98ec2d47ba62108a4393c4116d4361</sys_id>
+        <latest_snapshot>dafae4ed47ba62108a4393c4116d432b</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch4-05-14-2025_06-04-2025_1836.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=db98ec2d47ba62108a4393c4116d4361"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=db98ec2d47ba62108a4393c4116d4361^sys_idNOT IN62fae4ed47ba62108a4393c4116d436e"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>com.snc.process_flow.engine.ProcessPlan@5f66d924</plan>
+        <plan_id display_value="Inquiry Task">db98ec2d47ba62108a4393c4116d4361</plan_id>
+        <snapshot>dafae4ed47ba62108a4393c4116d432b</snapshot>
+        <sys_created_by>sei.tamiya</sys_created_by>
+        <sys_created_on>2025-07-17 08:41:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>62fae4ed47ba62108a4393c4116d436e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>sei.tamiya</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:41:19</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>

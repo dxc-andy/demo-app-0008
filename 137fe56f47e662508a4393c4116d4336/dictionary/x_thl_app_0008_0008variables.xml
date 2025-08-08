@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bdb7f6112bfae6505262fd69fe91bf55" extends="x_thl_phd_core_tr_variables" label="問い合わせ申請0008Variables" max_length="40" name="x_thl_app_0008_0008variables" type="collection">
+        <element label="問い合わせ内容" max_length="4000" name="u_inquiry_details" type="string"/>
+        <element label="申請者" max_length="32" name="u_applicant" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="u_applicant"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="04910fd52bfae6505262fd69fe91bfd8" extends="x_thl_phd_core_tr_task_fields" label="問い合わせ申請0008TaskFields" max_length="40" name="x_thl_app_0008_x_thl_app_0008_tr_task_fields_demo0008" type="collection">
+        <element label="作業内容" max_length="4000" name="u_inquiry_response" type="string"/>
+    </element>
+</database>
